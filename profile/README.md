@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/typetype-banner.svg" width="100%" alt="TypeType">
 
-  <p>Self-hosted web client for YouTube, BiliBili and NicoNico.</p>
+  <p>Self-hosted client for YouTube, BiliBili, NicoNico and Twitch.</p>
 </div>
 
 <p align="center">Project links</p>
@@ -9,7 +9,7 @@
 <div align="center">
   <a href="https://typetype.video"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/website-widget.svg" alt="Website"></a>
   <a href="https://roadmap.typetype.video"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/roadmap-widget.svg" alt="Roadmap"></a>
-  <a href="https://priveetee.github.io/Docs-TypeType/"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/documentation-widget.svg" alt="Documentation"></a>
+  <a href="https://typetype-video.github.io/Docs-TypeType/"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/documentation-widget.svg" alt="Documentation"></a>
   <a href="https://typetype.video/releases"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/releases-widget.svg" alt="Releases"></a>
 </div>
 
@@ -23,7 +23,7 @@
 <p align="center">Source code and licenses</p>
 
 <div align="center">
-  <a href="https://github.com/Priveetee/TypeType"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/source-widget.svg" alt="Source code"></a>
+  <a href="https://github.com/TypeType-Video/TypeType"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/source-widget.svg" alt="Source code"></a>
   <a href="https://git.typetype.video/TypeType-Video"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/git-mirror-widget.svg" alt="Git mirror"></a>
   <a href="https://opensource.org/license/mit"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/mit-widget.svg" alt="Frontend licensed under MIT"></a>
   <a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/gpl-widget.svg" alt="Server licensed under GPL-3.0"></a>
@@ -41,7 +41,7 @@ TypeType is designed to be self-hosted. Account information, settings, subscript
 
 TypeType communicates with supported media services and community APIs. Requests sent to those services may be subject to their respective privacy policies and terms.
 
-TypeType is not affiliated with, funded, authorized, or endorsed by YouTube, Google LLC, BiliBili, NicoNico, or their affiliates.
+TypeType is not affiliated with, funded, authorized, or endorsed by YouTube, Google LLC, BiliBili, NicoNico, Twitch, Twitch Interactive, Inc., or their affiliates.
 
 Any trademarks, service marks, trade names, or other intellectual property rights belong to their respective owners.
 
