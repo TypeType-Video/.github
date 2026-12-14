@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34" role="img" aria-labelledby="title">
+  <title id="title">TypeType for Android TV</title>
+  <rect width="120" height="34" rx="5" fill="#161316"/>
+  <path d="M34 4v26" stroke="#f2eeff" stroke-opacity=".12"/>
+  <g transform="translate(7 7) scale(.8333)" fill="none" stroke="#ff5f6d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m17 2-5 5-5-5"/><rect width="20" height="15" x="2" y="7" rx="2"/></g>
+  <text x="44" y="21.5" fill="#f2eeff" font-family="Arial, sans-serif" font-size="12" font-weight="600">Android TV</text>
+</svg>
