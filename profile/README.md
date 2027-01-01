@@ -17,7 +17,7 @@ You want to know the current position of TypeType about AI ? Go check [this](htt
 <p align="center">Community</p>
 
 <div align="center">
-  <a href="https://blorp.lemmy.zip/home/c/TypeType@lemmy.zip"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/lemmy-widget.svg" alt="TypeType on Lemmy"></a>
+  <a href="https://fluxer.gg/USlSJexZ"><img src="https://raw.githubusercontent.com/TypeType-Video/.github/main/profile/assets/fluxer-widget.svg" alt="TypeType on Fluxer"></a>
 </div>
 
 <p align="center">Source code and licenses</p>
